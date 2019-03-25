@@ -70,7 +70,7 @@ Example:
 [bin]
 include = 'src/no_air/*'
 
-[bin.'Config(API(air))')
+[bin.'Config(API(air))']
 include = 'src/*'
 exclude = [
     'src/no_air/*',
