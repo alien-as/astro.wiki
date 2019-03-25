@@ -24,21 +24,33 @@ include = ['src/*']
 # Source spec.
 
 Sources are specified within `bin`, `lib` and multiple `test` tables.
-`include` and `exclude` arrays are supported:
+`include` and `exclude` file patterns are noth supported.
 
 ```toml
+# Both bin and lib can be specified.
+[bin]
+include = 'src/ama-bin/*'
+# lib is implicitly loaded
+
 [lib]
-name = ''
+include = 'src/ama-lib/*'
+
+# Without a lib, this package isn't allowed
+# as a dependency.
 
 [[test]]
-perf-measure
+label = 'Perf measure'
+include = 'testsuite/perf/*'
 
 [[test]]
+label = 'Answer accuracy'
+include = 'testsuite/accuracy/*'
 ```
 
-### Main code
+## Main code
 
-`bin` sources produce final bytecode. requiring at least the following:
+`bin` sources produce final bytecode, requiring at least the following
+in a `x.as` file:
 
 ```actionscript
 package {
@@ -50,10 +62,23 @@ package {
 }
 ```
 
+## Conditional sources
 
+Example:
 
 ```toml
+[bin]
+include = 'src/no_air/*'
 
+[bin.'Config(API(air))')
+include = 'src/*'
+exclude = [
+    'src/no_air/*',
+    'src/os/*'
+]
+
+[bin.'Config(API(air))'.'Config(os = "win")']
+include = 'src/os/win/*'
 ```
 
 # 
