@@ -3,7 +3,7 @@
 **Content**
 
 * [Basic template](#basic-template)
-* [](#)
+* [Source spec.](#source-spec)
 * [](#)
 * [](#)
 * [](#)
@@ -21,9 +21,11 @@ version = '0.1.0'
 include = ['src/*']
 ```
 
-A particular `bin` table captures sources to produce a SWF.
+A particular `bin` table captures sources to produce bytecode/SWF, and a unnamed-package `main` function
+is used as the entry code.
+`lib` tables are also supported.
 
-# 
+# Source spec.
 
 
 
