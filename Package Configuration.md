@@ -4,6 +4,8 @@
 
 * [Basic template](#basic-template)
 * [Source spec.](#source-spec)
+  * [Main code](#main-code)
+  * [Conditional sources](#conditional-sources)
 * [](#)
 * [](#)
 * [](#)
@@ -70,14 +72,14 @@ Example:
 [bin]
 include = 'src/no_air/*'
 
-[bin.'Config(API(air))']
+[bin.'Cfg(api = "air"))']
 include = 'src/*'
 exclude = [
     'src/no_air/*',
     'src/os/*'
 ]
 
-[bin.'Config(API(air))'.'Config(os = "win")']
+[bin.'Cfg(api = "air"))'.'Cfg(os = "win")']
 include = 'src/os/win/*'
 ```
 
