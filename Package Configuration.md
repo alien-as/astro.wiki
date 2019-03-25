@@ -21,8 +21,8 @@ version = '0.1.0'
 include = ['src/*']
 ```
 
-A particular `bin` table captures sources to produce bytecode/SWF, and a unnamed-package `main` function
-is used as the entry code.
+A particular `bin` table captures sources to produce bytecode/SWF. Also, entry code goes on a
+unnamed-package `main` function.
 `lib` tables are also supported.
 
 # Source spec.
