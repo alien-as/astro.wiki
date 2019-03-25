@@ -29,4 +29,4 @@ $ astro back default adobe-air
 
 You can also re-use a ZIP: `$ astro back install adobe-air --ar AIRSDK_Compiler.zip`.
 
-For more, look at [Compiler](Compiler.md).
+For more, look at [Compiler](Compiler).

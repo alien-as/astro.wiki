@@ -3,7 +3,7 @@ Astro manages compilers and SDKs, called _backend_ compilers.
 General commands:
 
 * Manage compilers with `astro back --help`.
-* Install one with `astro back install <which?>`, as shown in [Installation](Installation.md).
+* Install one with `astro back install <which?>`, as shown in [Installation](Installation).
 * Use it by running `astro back default <which?>` once or prefix build commands with `astro back use <which?> command`.
 
 # Compatibility
