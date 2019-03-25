@@ -6,9 +6,8 @@
 * [Source spec.](#source-spec)
   * [Main code](#main-code)
   * [Conditional sources](#conditional-sources)
-* [](#)
-* [](#)
-* [](#)
+* [Compiler options](#compiler-options)
+* [Dependencies](#dependencies)
 
 # Basic template
 
@@ -18,6 +17,7 @@ Config generated through `astro new hello-world`:
 [package]
 name = 'hello-world'
 version = '0.1.0'
+authors = ['user <e-mail>']
 
 [bin]
 include = ['src/*']
@@ -83,8 +83,52 @@ exclude = [
 include = 'src/os/win/*'
 ```
 
-# 
+`Cfg` entries (e.g. `api`, `os`...) are provided by
+Astro.
 
+* `api` is _by default_ provided to match the
+  backend compiler.
+* `os` is only valid depending on the backend
+  and its value depends in given command options.
 
+# Compiler options
 
-# 
+```toml
+[compiler]
+# Disable warnings
+allow = [
+    'conditional-assignment'
+]
+```
+
+# Dependencies
+
+Overview:
+
+```toml
+[dependencies]
+some-lib = '0' # (alpha)
+nom = '1.7'
+
+# Patch component defaults to latest
+# when downloading dependency.
+
+# One cannot have different versions of the
+# same dependency.
+some-lib = '1.24'
+
+# However, if major number is compatible, it'll
+# work. We had nom 1.7 above.
+
+nom = '1.9'
+
+# nom 1.9 is preferred over 1.7.
+
+# Packages above belong to registry,
+# so they're local.
+
+# You can also use GitHub and file-local packages,
+# known as external packages.
+
+unicode-gc = { git = 'https://github.com/hydroper/unicode-gc' }
+```
