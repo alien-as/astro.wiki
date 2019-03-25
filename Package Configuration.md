@@ -26,7 +26,7 @@ include = ['src/*']
 # Source spec.
 
 Sources are specified within `bin`, `lib` and multiple `test` tables.
-`include` and `exclude` file patterns are noth supported.
+`include` and `exclude` file patterns are both supported.
 
 ```toml
 # Both bin and lib can be specified.
