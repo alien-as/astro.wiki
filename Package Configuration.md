@@ -10,24 +10,51 @@
 
 # Basic template
 
-Basic generated template:
+Config generated through `astro new hello-world`:
 
 ```toml
 [package]
 name = 'hello-world'
 version = '0.1.0'
 
-[[bin]]
+[bin]
 include = ['src/*']
 ```
 
-A particular `bin` table captures sources to produce bytecode/SWF. Also, entry code goes on a
-unnamed-package `main` function.
-`lib` tables are also supported.
-
 # Source spec.
 
+Sources are specified within `bin`, `lib` and multiple `test` tables.
+`include` and `exclude` arrays are supported:
 
+```toml
+[lib]
+name = ''
+
+[[test]]
+perf-measure
+
+[[test]]
+```
+
+### Main code
+
+`bin` sources produce final bytecode. requiring at least the following:
+
+```actionscript
+package {
+    import flash.display.*
+
+    public function main(sprite: Sprite): void {
+        // Main code
+    }
+}
+```
+
+
+
+```toml
+
+```
 
 # 
 
