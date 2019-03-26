@@ -8,6 +8,7 @@
   * [Conditional sources](#conditional-sources)
 * [Compiler options](#compiler-options)
 * [Dependencies](#dependencies)
+* [Build scripts](#build-scripts)
 
 # Basic template
 
@@ -132,3 +133,7 @@ nom = '1.9'
 
 unicode-gc = { git = 'https://github.com/hydroper/unicode-gc' }
 ```
+
+# Build scripts
+
+Build scripts will be supported in the future.
