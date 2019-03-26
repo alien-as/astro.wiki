@@ -1,4 +1,4 @@
-`Astro.toml` is a config file found in the root of every particular Astro package, written in TOML.
+`astro.toml` is a config file found in the root of every particular Astro package, written in TOML.
 
 **Content**
 
