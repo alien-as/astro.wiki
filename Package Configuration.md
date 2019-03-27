@@ -76,12 +76,12 @@ include = 'src/no_air/*'
 [bin.'Cfg(api = "air"))']
 include = 'src/*'
 exclude = [
-    'src/no_air/*',
-    'src/os/*'
+    'src/no_air/**',
+    'src/os/**'
 ]
 
 [bin.'Cfg(api = "air"))'.'Cfg(os = "win")']
-include = 'src/os/win/*'
+include = 'src/os/win/**'
 ```
 
 `Cfg` entries (e.g. `api`, `os`...) are provided by
