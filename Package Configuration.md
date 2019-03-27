@@ -32,22 +32,22 @@ Sources are specified within `bin`, `lib` and multiple `test` tables.
 ```toml
 # Both bin and lib can be specified.
 [bin]
-include = 'src/ama-bin/*'
+include = 'src/ama-bin/**'
 # lib is implicitly loaded
 
 [lib]
-include = 'src/ama-lib/*'
+include = 'src/ama-lib/**'
 
 # Without a lib, this package isn't allowed
 # as a dependency.
 
 [[test]]
 label = 'Perf measure'
-include = 'testsuite/perf/*'
+include = 'testsuite/perf/**'
 
 [[test]]
 label = 'Answer accuracy'
-include = 'testsuite/accuracy/*'
+include = 'testsuite/accuracy/**'
 ```
 
 ## Main code
