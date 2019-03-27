@@ -1,4 +1,4 @@
-Adobe AIR is a app development platform. It can be installed with `$ astro bc install adobe-air`; see [Compiler](../Compiler).
+Adobe AIR is a app development platform. It can be installed with `$ astro bc install adobe-air`; see [Compiler](Compiler).
 
 ## Configuration
 
