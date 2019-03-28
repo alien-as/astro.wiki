@@ -8,6 +8,7 @@
   * [Conditional sources](#conditional-sources)
 * [Compiler options](#compiler-options)
 * [Dependencies](#dependencies)
+  * [Conditional dependencies](#conditional-dependencies)
 * [Build scripts](#build-scripts)
 
 # Basic template
@@ -84,13 +85,16 @@ exclude = [
 include = 'src/os/win/**'
 ```
 
-`Cfg` entries (e.g. `api`, `os`...) are provided by
-Astro.
+`Cfg` entries (e.g. `api`, `os`...) are provided by Astro.
 
 * `api` is _by default_ provided to match the
   backend compiler.
-* `os` is only valid depending on the backend
-  and its value depends in given command options.
+* `os` can be given by any build command. It defaults to the host system.
+* `feature`s are passed to build commands.
+
+```
+$ astro build --os win --feature d3d11
+```
 
 # Compiler options
 
@@ -133,6 +137,10 @@ nom = '1.9'
 
 unicode-gc = { git = 'https://github.com/hydroper/unicode-gc' }
 ```
+
+## Conditional dependencies
+
+See [Conditional sources](#conditional-sources). The `dependencies` table will also accept nested `Cfg(...)` keys.
 
 # Build scripts
 
