@@ -81,11 +81,11 @@ exclude = [
     'src/os/**'
 ]
 
-[bin.'Cfg(api = "air"))'.'Cfg(os = "win")']
+[bin.'Cfg(api = "air"))'.'Cfg(target = "win")']
 include = 'src/os/win/**'
 ```
 
-`Cfg` entries (e.g. `api`, `os`...) are provided by Astro.
+`Cfg` entries (e.g. `api`, `target`...) are provided by Astro.
 
 * `api` is _by default_ provided to match the backend compiler.
 * `target` can be given by any build command. The backend compiler provides a proper default (e.g., the host system).
