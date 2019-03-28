@@ -87,9 +87,8 @@ include = 'src/os/win/**'
 
 `Cfg` entries (e.g. `api`, `os`...) are provided by Astro.
 
-* `api` is _by default_ provided to match the
-  backend compiler.
-* `os` can be given by any build command. It defaults to the host system.
+* `api` is _by default_ provided to match the backend compiler.
+* `target` can be given by any build command. The backend compiler provides a proper default (e.g., the host system).
 * `feature`s are passed to build commands.
 
 ```
