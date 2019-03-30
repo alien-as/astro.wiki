@@ -23,10 +23,10 @@ Astro uses a backend compiler for build commands. A compiler may be a entire SDK
 Once you install Astro, you may want to install `adobe-air` compiler:
 
 ```sh
-$ astro bc install adobe-air
-$ astro bc default adobe-air
+$ astro bc install air
+$ astro bc default air
 ```
 
-You can also re-use an archive: `$ astro bc install adobe-air --ar AIRSDK_Compiler.zip`.
+You can also re-use an archive: `$ astro bc install air --ar AIRSDK_Compiler.zip`.
 
 For more, look at [Compiler](Compiler).
