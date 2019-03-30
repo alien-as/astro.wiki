@@ -27,6 +27,6 @@ $ astro bc install air
 $ astro bc default air
 ```
 
-You can also re-use an archive: `$ astro bc install air --ar AIRSDK_Compiler.zip`.
+You can also re-use an archive: `$ astro bc install air -f AIRSDK_Compiler.zip`.
 
 For more, look at [Compiler](Compiler).
