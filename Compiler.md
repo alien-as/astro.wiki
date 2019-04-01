@@ -4,7 +4,7 @@ General commands:
 
 * Manage compilers with `astro bc help`.
 * Install one with `astro bc install <which?>`, as shown in [Installation](Installation).
-* Use it by running `astro bc default <which?>` once or prefix build commands with `astro bc use <which?> command`.
+* Use it by running `astro bc default <which?>`.
 
 # Compatibility
 
