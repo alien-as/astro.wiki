@@ -137,6 +137,8 @@ nom = '1.9'
 unicode-gc = { git = 'https://github.com/hydroper/unicode-gc' }
 ```
 
+* `dev-dependencies` and `build-dependencies` are also supported. Explained later.
+
 ## Conditional dependencies
 
 See [Conditional sources](#conditional-sources). The `dependencies` table will also accept nested `Cfg(...)` keys.
